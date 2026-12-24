@@ -1,0 +1,655 @@
+{
+  "name": "Noise_IK_25519_AESGCM_SHA256",
+  "link": "webpoint:e31a938f1a201741f7bd3673148e55a5.eaYx7t4b-cmPEgMs3q3Q56B5OY_HhriMyEbsia-FpRo",
+  "prologue": "706f7274616c732d72656c61792d653265652f31",
+  "initiator": {
+    "privateId": "aaaaaaaaaaaaaaaaaaaaaaaa1",
+    "address": "97bfbf34ad63b6ccb898a9b3ea5803d5",
+    "staticPrivate": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "staticPublic": "8f40c5adb68f25624ae5b214ea767a6ec94d829d3d7b5e1ad1ba6f3e2138285f",
+    "staticPublicInLink": "j0DFrbaPJWJK5bIU6nZ6bslNgp09e14a0bpvPiE4KF8",
+    "ephemeralPrivate": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+    "ephemeralPublic": "358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd166254"
+  },
+  "responder": {
+    "privateId": "bbbbbbbbbbbbbbbbbbbbbbbb2",
+    "address": "e31a938f1a201741f7bd3673148e55a5",
+    "staticPrivate": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "staticPublic": "79a631eede1bf9c98f12032cdeadd0e7a079398fc786b88cc846ec89af85a51a",
+    "staticPublicInLink": "eaYx7t4b-cmPEgMs3q3Q56B5OY_HhriMyEbsia-FpRo",
+    "ephemeralPrivate": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+    "ephemeralPublic": "675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f"
+  },
+  "initiation": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd166254490e569fb851e5473faf5b049247be8dec982dd5d100c69783e410f8ebbf10946ea997e811d3e68ae7692f682c2e7626c6fef8179da0d41b7f33f15062c25dc8",
+  "response": "02675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52ff1c76d0287227736856135649b85e1a2",
+  "handshakeHash": "3d88237ce5eb0db8d10343e46353ffe2505698de927f0a0e696fec67daf683a2",
+  "keys": {
+    "initiatorToResponder": "4411c16f11653a2536bb60e65e6fed3342c32d538bdf7399ed2bc11f9e096424",
+    "responderToInitiator": "a4973743938e78da5ac6a7da38bc6f6cf889c02d19fe847b5c189c395ad8d71b"
+  },
+  "data": [
+    {
+      "from": "initiator",
+      "counter": 0,
+      "frame": "a16474797065656e746572",
+      "message": "0300000000000000000ff6a27830a514a29cf7b6035387cfb6bd3d208e9fe458d9917721"
+    },
+    {
+      "from": "responder",
+      "counter": 0,
+      "frame": "a0",
+      "message": "0300000000000000000782425a545643209b7ee12a639498d2af"
+    },
+    {
+      "from": "initiator",
+      "counter": 7,
+      "frame": "",
+      "message": "03000000000000000769d54df9b7069db054d38b496cae2861"
+    },
+    {
+      "from": "responder",
+      "counter": 4294967296,
+      "frame": "706f7274616c73",
+      "message": "0300000001000000005e8c1b0aad1da25e541f2c2153c0e6fb5e59cda3820bf1",
+      "note": "a counter above 32 bits"
+    },
+    {
+      "from": "initiator",
+      "counter": 9007199254740992,
+      "frame": "706f7274616c73",
+      "message": "0300200000000000000074395a3aa5e007e421f31175677efb2abb8508ec18bd",
+      "note": "the counter 2^53"
+    },
+    {
+      "from": "responder",
+      "counter": 9223372036854775807,
+      "frame": "706f7274616c73",
+      "message": "037fffffffffffffff3c088939ee31a6ec3ec5dbc322f1cce5920743c76d8142",
+      "note": "the counter 2^63 - 1"
+    },
+    {
+      "from": "initiator",
+      "counter": 9223372036854775808,
+      "frame": "706f7274616c73",
+      "message": "0380000000000000005c61a2e631d71fecd9612e7040caaef1129f9a67bf3976",
+      "note": "the counter 2^63"
+    },
+    {
+      "from": "responder",
+      "counter": 18446744073709551614,
+      "frame": "706f7274616c73",
+      "message": "03fffffffffffffffe802cc45a711639e08db746522bf2ed554d1e71fb90a97b",
+      "note": "the counter 2^64 - 2, the highest that is accepted"
+    }
+  ],
+  "refusedInitiations": [
+    {
+      "message": "010000000000000000000000000000000000000000000000000000000000000000490e569fb851e5473faf5b049247be8dec982dd5d100c69783e410f8ebbf10946ea997e811d3e68ae7692f682c2e7626c6fef8179da0d41b7f33f15062c25dc8",
+      "why": "the ephemeral key is 32 zero bytes",
+      "note": "names no check: the authentication refuses it too"
+    },
+    {
+      "message": "010000000000000000000000000000000000000000000000000000000000000000cd499872e4734d0546a15c99c75a3e95b4852c6c721b4d5a609b274cf737f2a270841818bd0e63d067ab76244e7e2856652867b1333cc7e936432d491dafca04",
+      "why": "the ephemeral key is 32 zero bytes, and so is the result of es",
+      "check": "zero"
+    },
+    {
+      "message": "010100000000000000000000000000000000000000000000000000000000000000cd499872e4734d0546a15c99c75a3e95b4852c6c721b4d5a609b274cf737f2a25a4830a2d762d16dc19596e9a587ec6c8d6b9365e61115efbdbe9bc0cb65b8f5",
+      "why": "the ephemeral key is 1, and the result of es is 32 zero bytes",
+      "check": "zero"
+    },
+    {
+      "message": "01e0eb7a7c3b41b8ae1656e3faf19fc46ada098deb9c32b1fd866205165f49b800cd499872e4734d0546a15c99c75a3e95b4852c6c721b4d5a609b274cf737f2a24ba5326b9e758986677c2f6e77e1f150b23fa2c5c501c8aa7ee621140da5f723",
+      "why": "the ephemeral key has order 8, and the result of es is 32 zero bytes",
+      "check": "zero"
+    },
+    {
+      "message": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd166254490e569fb851e5473faf5b049247be8dec982dd5d100c69783e410f8ebbf1014891db7e34fd91981851f4dc1fffd9f3de87c8cbbfec717d88f8246568ac90cff",
+      "why": "the static key is written with its top bit set",
+      "check": "canonical"
+    },
+    {
+      "message": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd16625430b16ccdf1213fda8ab516ef87ce3b1cda2a50b713846772ada180393578c7b44e7aea48cfd747ca9ccfc61567fb0edc4cd6731cef399d10a7b0c8e40fbac7b9",
+      "why": "the static key 9 is written as 2^255 - 10",
+      "check": "canonical"
+    },
+    {
+      "message": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd166254bfe8a2dcd0c539ecfa58ea3ca69c140485ac96c72bfd20019a18934f65029dd1c1c19f37f9f1717adb37b777945a9c449a074adbb965ae5fd0bde9717e03c536",
+      "why": "the static key is the responder's own",
+      "check": "own"
+    },
+    {
+      "message": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd16625426a5e94e359f788b631c0aea89ae0089ffdc22a370492970d43c7ad095ce80cbd5641037692cece67d6d47058145767a312770181e4dbf577ac96cdf6aeb0912",
+      "why": "the static key has order 8, and the result of ss is 32 zero bytes",
+      "check": "zero"
+    },
+    {
+      "message": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd1662d4490e569fb851e5473faf5b049247be8dec982dd5d100c69783e410f8ebbf10946ea997e811d3e68ae7692f682c2e7626c6fef8179da0d41b7f33f15062c25dc8",
+      "why": "the top bit of the ephemeral key was set after the initiation was written",
+      "check": "authentication"
+    },
+    {
+      "message": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd166254490e569fb851e5473faf5b049247be8dec982dd5d100c69783e410f8ebbf10946ea997e811d3e68ae7692f682c2e7626e224f7e241d5498f7df3cba19e4832d0e2",
+      "why": "it carries a payload of 1 byte, so it has 98 bytes",
+      "check": "size"
+    },
+    {
+      "message": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd166254490e569fb851e5473faf5b049247be8dec982dd5d100c69783e410f8ebbf10946ea997e811d3e68ae7692f682c2e7626c7fef8179da0d41b7f33f15062c25dc8",
+      "why": "the first byte of the last tag is changed",
+      "check": "authentication"
+    },
+    {
+      "message": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd166254490e569fb851e5473faf5b049247be8dec982dd5d100c69783e410f8ebbf10946fa997e811d3e68ae7692f682c2e7626b846a5e75c39138d2195fcacc83eb695",
+      "why": "the first byte of the tag over the static key was changed before it was hashed, so the last tag is right",
+      "check": "authentication"
+    }
+  ],
+  "refusedKeyTexts": [
+    {
+      "text": "eaYx7t4b-cmPEgMs3q3Q56B5OY_HhriMyEbsia-FpZo",
+      "why": "the top bit of the key is set"
+    },
+    {
+      "text": "eaYx7t4b-cmPEgMs3q3Q56B5OY_HhriMyEbsia-FpRp",
+      "why": "the two spare bits of the last character are not zero"
+    },
+    {
+      "text": "eaYx7t4b-cmPEgMs3q3Q56B5OY_HhriMyEbsia-FpR",
+      "why": "42 characters"
+    },
+    {
+      "text": "eaYx7t4b-cmPEgMs3q3Q56B5OY_HhriMyEbsia-FpRo=",
+      "why": "padding"
+    },
+    {
+      "text": "+aYx7t4b+cmPEgMs3q3Q56B5OY_HhriMyEbsia-FpRo",
+      "why": "a character outside base64url"
+    },
+    {
+      "text": "7f_______________________________________38",
+      "why": "2^255 - 19"
+    },
+    {
+      "text": "9v_______________________________________38",
+      "why": "2^255 - 10"
+    },
+    {
+      "text": "_________________________________________38",
+      "why": "2^255 - 1"
+    },
+    {
+      "text": "eaYx7t4b-cmPEgMs3q3Q56B5OY_HhriMyEbsia-FpRo\n",
+      "why": "a line end after the 43 characters"
+    }
+  ],
+  "acceptedKeyTexts": [
+    {
+      "text": "eaYx7t4b-cmPEgMs3q3Q56B5OY_HhriMyEbsia-FpRo",
+      "key": "79a631eede1bf9c98f12032cdeadd0e7a079398fc786b88cc846ec89af85a51a",
+      "note": "the responder's key"
+    },
+    {
+      "text": "7P_______________________________________38",
+      "key": "ecffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+      "note": "2^255 - 20, the largest canonical key"
+    },
+    {
+      "text": "7f7______________________________________38",
+      "key": "edfeffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+      "note": "2^255 - 275: byte 31 is 7f and byte 0 is ed, but byte 1 is not ff"
+    },
+    {
+      "text": "7f_______________________________________n8",
+      "key": "edfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe7f",
+      "note": "2^255 - 2^240 - 19: byte 31 is 7f and byte 0 is ed, but byte 30 is not ff"
+    },
+    {
+      "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "key": "0000000000000000000000000000000000000000000000000000000000000000",
+      "note": "0, the smallest key: it is canonical, although no handshake with it is possible"
+    }
+  ],
+  "acceptedInitiations": [
+    {
+      "message": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd166254cf4e93320edec025754ae9107831c4e325d5af48ec7b988d525e7fc6ca8738cb130056ce6191ac918eb03e54e99df7a9c9e69fbaced2b040219052d0b4be63a3",
+      "initiatorStatic": "0900000000000000000000000000000000000000000000000000000000000000",
+      "note": "the static key 9, written canonically"
+    },
+    {
+      "message": "01358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd1662d4490e569fb851e5473faf5b049247be8dec982dd5d100c69783e410f8ebbf1094ed2de613cf7a21af740dc70fdc81faa261b92367db4958b79335717075e8611b",
+      "initiatorStatic": "8f40c5adb68f25624ae5b214ea767a6ec94d829d3d7b5e1ad1ba6f3e2138285f",
+      "note": "the ephemeral key is written with its top bit set"
+    },
+    {
+      "message": "01f6ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f1b9ee0e36620a3d9c6718634b3e4ea5fec3e7c2160c618b911a72649b0437bce702e6398028c88153e2ce78f4384e612315bf7ea0e6c31d33fa541b32638a2ec",
+      "initiatorStatic": "8f40c5adb68f25624ae5b214ea767a6ec94d829d3d7b5e1ad1ba6f3e2138285f",
+      "note": "the ephemeral key 9 is written as 2^255 - 10"
+    }
+  ],
+  "refusedResponses": [
+    {
+      "message": "0200000000000000000000000000000000000000000000000000000000000000008c5b1966b8bfdac0b7c0fa2ecbb45085",
+      "why": "the ephemeral key is 32 zero bytes, and so are the results of ee and se",
+      "check": "zero"
+    },
+    {
+      "message": "0201000000000000000000000000000000000000000000000000000000000000002ab15cde8da14b1bc90399ef91302c33",
+      "why": "the ephemeral key is 1, and the results of ee and se are 32 zero bytes",
+      "check": "zero"
+    },
+    {
+      "message": "02e0eb7a7c3b41b8ae1656e3faf19fc46ada098deb9c32b1fd866205165f49b800202e8d2f4fda4a1a7924427ff63a3b99",
+      "why": "the ephemeral key has order 8, and the results of ee and se are 32 zero bytes",
+      "check": "zero"
+    },
+    {
+      "message": "02675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea5aff1c76d0287227736856135649b85e1a2",
+      "why": "the top bit of the ephemeral key was set after the response was written",
+      "check": "authentication"
+    },
+    {
+      "message": "02675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52fc71beb311d32bfbf420ef6427e1dc2ec98",
+      "why": "it carries a payload of 1 byte, so it has 50 bytes",
+      "check": "size"
+    },
+    {
+      "message": "02675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52ff0c76d0287227736856135649b85e1a2",
+      "why": "the first byte of the tag is changed",
+      "check": "authentication"
+    }
+  ],
+  "acceptedResponses": [
+    {
+      "message": "02675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea5afbbcf0b434499d5713ae4396831cea936",
+      "note": "the ephemeral key is written with its top bit set"
+    },
+    {
+      "message": "02f6ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fb5b1b1d10e9eeadef98571a3116d31e1",
+      "note": "the ephemeral key 9 is written as 2^255 - 10"
+    }
+  ],
+  "refusedData": [
+    {
+      "from": "responder",
+      "message": "03ffffffffffffffff12142f47830ac917ba1d3ea94b6112bf64374035a1d075",
+      "why": "the counter is 2^64 - 1"
+    },
+    {
+      "from": "initiator",
+      "message": "0300000000000000000ff6a27830a514a29cf7b6035387cf",
+      "why": "24 bytes"
+    },
+    {
+      "from": "initiator",
+      "message": "0300000000000000000ff6a27830a514a29cf7b6025387cfb6bd3d208e9fe458d9917721",
+      "why": "the first byte of the tag is changed",
+      "check": "authentication"
+    }
+  ],
+  "memory": {
+    "key": "808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9f",
+    "frame": "706f7274616c73",
+    "sequences": [
+      {
+        "note": "repeats, the edges of the 63 remembered counters, a message that does not open, and counters above 32 bits",
+        "steps": [
+          {
+            "counter": 0,
+            "result": "accepted",
+            "message": "030000000000000000072a84952747878fe96c878dda05de668f14e6dc2f6ec5"
+          },
+          {
+            "counter": 0,
+            "result": "dropped",
+            "message": "030000000000000000072a84952747878fe96c878dda05de668f14e6dc2f6ec5"
+          },
+          {
+            "counter": 5,
+            "result": "accepted",
+            "message": "03000000000000000597f63d192a3d9164b76c20d30cd6a3f03edf8a99261e6d"
+          },
+          {
+            "counter": 3,
+            "result": "accepted",
+            "message": "030000000000000003ec77b6621128ad7502769ae9121774bab41c011cb5abbf"
+          },
+          {
+            "counter": 3,
+            "result": "dropped",
+            "message": "030000000000000003ec77b6621128ad7502769ae9121774bab41c011cb5abbf"
+          },
+          {
+            "counter": 69,
+            "result": "accepted",
+            "message": "0300000000000000453dd06865b458ba15eb1d19ca8771473b2e2b411f7c500e"
+          },
+          {
+            "counter": 5,
+            "result": "dropped",
+            "message": "03000000000000000597f63d192a3d9164b76c20d30cd6a3f03edf8a99261e6d"
+          },
+          {
+            "counter": 6,
+            "result": "accepted",
+            "message": "0300000000000000061b101080d99a63ee17287e6c4009348a8fa4a6a0e6bd20"
+          },
+          {
+            "counter": 6,
+            "result": "dropped",
+            "message": "0300000000000000061b101080d99a63ee17287e6c4009348a8fa4a6a0e6bd20"
+          },
+          {
+            "counter": 70,
+            "result": "accepted",
+            "message": "03000000000000004655d1967402aaed77fd8b7946be0e71db392ef82c68dd87"
+          },
+          {
+            "counter": 6,
+            "result": "dropped",
+            "message": "0300000000000000061b101080d99a63ee17287e6c4009348a8fa4a6a0e6bd20"
+          },
+          {
+            "counter": 7,
+            "result": "accepted",
+            "message": "0300000000000000077e47b16b86836c1eca9e37ee13ec62c4784123c856f3d5"
+          },
+          {
+            "counter": 1000,
+            "result": "not opened",
+            "message": "0300000000000003e8c522442de24efd1177984c9dcc701f9f70cbfc2bd64a16"
+          },
+          {
+            "counter": 100,
+            "result": "accepted",
+            "message": "03000000000000006447c8ca9c840105ec676a5e593ca35954be3ade9e77a3d9"
+          },
+          {
+            "counter": 37,
+            "result": "accepted",
+            "message": "030000000000000025517b06dbeb204d29ad7bf57becad217a5b1dd44632a792"
+          },
+          {
+            "counter": 36,
+            "result": "dropped",
+            "message": "03000000000000002444e1dd7e508d1510d016fd5858e5929a304f38432f5037"
+          },
+          {
+            "counter": 4294967296,
+            "result": "accepted",
+            "message": "03000000010000000075695e0ca52649bf79f4ea555a2fe154f01faebd8455c9"
+          },
+          {
+            "counter": 4294967295,
+            "result": "accepted",
+            "message": "0300000000fffffffffad1d1f8d4d520cf8e9cd5fb092890c369b1047e2538ab"
+          },
+          {
+            "counter": 4294967233,
+            "result": "accepted",
+            "message": "0300000000ffffffc165629e53657afff12fcc4544b83f0f79286fbfa2bcc62a"
+          },
+          {
+            "counter": 4294967232,
+            "result": "dropped",
+            "message": "0300000000ffffffc0ef5649db16b6e4514141cade641f870b6bb5b87c0c3a2c"
+          },
+          {
+            "counter": 100,
+            "result": "dropped",
+            "message": "03000000000000006447c8ca9c840105ec676a5e593ca35954be3ade9e77a3d9"
+          },
+          {
+            "counter": 9007199254740991,
+            "result": "accepted",
+            "message": "03001fffffffffffff537fe3c8ec9e435001110df272ae35f3f63ed1b055418e"
+          }
+        ]
+      },
+      {
+        "note": "what is remembered after the highest counter grows by 1, 31, 32, 64, 63 and 100",
+        "steps": [
+          {
+            "counter": 10,
+            "result": "accepted",
+            "message": "03000000000000000a5e9dad14a2d6ca58f480597b0fdc02c7957ce92c781bf6"
+          },
+          {
+            "counter": 9,
+            "result": "accepted",
+            "message": "0300000000000000096e660ef9141e5fb88b417f8652c4060336b5f19d8d06ab"
+          },
+          {
+            "counter": 11,
+            "result": "accepted",
+            "message": "03000000000000000ba7eaefe23edd09d9afbaa1e3416a796c8b7ed2af393872"
+          },
+          {
+            "counter": 11,
+            "result": "dropped",
+            "message": "03000000000000000ba7eaefe23edd09d9afbaa1e3416a796c8b7ed2af393872"
+          },
+          {
+            "counter": 10,
+            "result": "dropped",
+            "message": "03000000000000000a5e9dad14a2d6ca58f480597b0fdc02c7957ce92c781bf6"
+          },
+          {
+            "counter": 42,
+            "result": "accepted",
+            "message": "03000000000000002a5eeb2806b0a55854548db3466cc9e3144cc7d50c050bf8"
+          },
+          {
+            "counter": 10,
+            "result": "dropped",
+            "message": "03000000000000000a5e9dad14a2d6ca58f480597b0fdc02c7957ce92c781bf6"
+          },
+          {
+            "counter": 74,
+            "result": "accepted",
+            "message": "03000000000000004a5126dbb0ea243ce9d74e53bb550ed9c9a56ae7cef8284b"
+          },
+          {
+            "counter": 43,
+            "result": "accepted",
+            "message": "03000000000000002b3a5feb1b386dcca810c7dc1a31afaa51f61db30e8aa990"
+          },
+          {
+            "counter": 42,
+            "result": "dropped",
+            "message": "03000000000000002a5eeb2806b0a55854548db3466cc9e3144cc7d50c050bf8"
+          },
+          {
+            "counter": 11,
+            "result": "dropped",
+            "message": "03000000000000000ba7eaefe23edd09d9afbaa1e3416a796c8b7ed2af393872"
+          },
+          {
+            "counter": 138,
+            "result": "accepted",
+            "message": "03000000000000008a97859e5cee93fce9742985b9ad61ed7a70b196bbd15841"
+          },
+          {
+            "counter": 138,
+            "result": "dropped",
+            "message": "03000000000000008a97859e5cee93fce9742985b9ad61ed7a70b196bbd15841"
+          },
+          {
+            "counter": 106,
+            "result": "accepted",
+            "message": "03000000000000006afed20673644ddbaf949ddbfcecbabb58e4f32d352e4e3d"
+          },
+          {
+            "counter": 75,
+            "result": "accepted",
+            "message": "03000000000000004b90693f4076502f0611738f8999991a6d4e828ad47a3249"
+          },
+          {
+            "counter": 201,
+            "result": "accepted",
+            "message": "0300000000000000c9bb0cfae42c9ab0cced9cebe7749925d6f9b3f1e987bccc"
+          },
+          {
+            "counter": 138,
+            "result": "dropped",
+            "message": "03000000000000008a97859e5cee93fce9742985b9ad61ed7a70b196bbd15841"
+          },
+          {
+            "counter": 301,
+            "result": "accepted",
+            "message": "03000000000000012d69f8fbbfc25958bd0a7ee62e905f01b72fc593a2cd831f"
+          },
+          {
+            "counter": 301,
+            "result": "dropped",
+            "message": "03000000000000012d69f8fbbfc25958bd0a7ee62e905f01b72fc593a2cd831f"
+          },
+          {
+            "counter": 265,
+            "result": "accepted",
+            "message": "030000000000000109cb231f9e5a3eee54aefeec8d3b9a82e45b4dd015229ba9"
+          },
+          {
+            "counter": 238,
+            "result": "accepted",
+            "message": "0300000000000000ee7d89a49044e2ac8f53cb75020787b5f0baa3d87b152fa6"
+          },
+          {
+            "counter": 237,
+            "result": "dropped",
+            "message": "0300000000000000ed87f6ae4be7b38952c82f0c1717ef7232d3f4f39362bdcc"
+          }
+        ]
+      },
+      {
+        "note": "a message that does not open and has a counter below the highest, and distances of 2^32 and more",
+        "steps": [
+          {
+            "counter": 7,
+            "result": "accepted",
+            "message": "0300000000000000077e47b16b86836c1eca9e37ee13ec62c4784123c856f3d5"
+          },
+          {
+            "counter": 5,
+            "result": "not opened",
+            "message": "03000000000000000597f63d192a3d9164b76c20d30cd6a3f03edf8a99261e6c"
+          },
+          {
+            "counter": 5,
+            "result": "accepted",
+            "message": "03000000000000000597f63d192a3d9164b76c20d30cd6a3f03edf8a99261e6d"
+          },
+          {
+            "counter": 5,
+            "result": "dropped",
+            "message": "03000000000000000597f63d192a3d9164b76c20d30cd6a3f03edf8a99261e6d"
+          },
+          {
+            "counter": 4294967303,
+            "result": "accepted",
+            "message": "030000000100000007b8e1e3c9a2d88db7c7249b4331f7741d3b65daece226cb"
+          },
+          {
+            "counter": 4294967301,
+            "result": "accepted",
+            "message": "03000000010000000552bb6b732a8a718efaa150393736b499e2fe28bdfaa48e"
+          },
+          {
+            "counter": 4294967303,
+            "result": "dropped",
+            "message": "030000000100000007b8e1e3c9a2d88db7c7249b4331f7741d3b65daece226cb"
+          },
+          {
+            "counter": 7,
+            "result": "dropped",
+            "message": "0300000000000000077e47b16b86836c1eca9e37ee13ec62c4784123c856f3d5"
+          },
+          {
+            "counter": 6,
+            "result": "dropped",
+            "message": "0300000000000000061b101080d99a63ee17287e6c4009348a8fa4a6a0e6bd20"
+          },
+          {
+            "counter": 18446744073709551614,
+            "result": "accepted",
+            "message": "03fffffffffffffffecead06cf0d395152cbea5340ac3917f7ee112d2c6bf4c3"
+          },
+          {
+            "counter": 7,
+            "result": "dropped",
+            "message": "0300000000000000077e47b16b86836c1eca9e37ee13ec62c4784123c856f3d5"
+          }
+        ]
+      },
+      {
+        "note": "counters of 2^53 and above",
+        "steps": [
+          {
+            "counter": 9007199254740992,
+            "result": "accepted",
+            "message": "0300200000000000007a1e1fb9af13a8c9afb68726f5da30d87c605402191162"
+          },
+          {
+            "counter": 9007199254740993,
+            "result": "accepted",
+            "message": "0300200000000000019f743846d6ea9a731b0136be4d49a5a87c4794a0ee8e71"
+          },
+          {
+            "counter": 9007199254740992,
+            "result": "dropped",
+            "message": "0300200000000000007a1e1fb9af13a8c9afb68726f5da30d87c605402191162"
+          },
+          {
+            "counter": 9223372036854775807,
+            "result": "accepted",
+            "message": "037fffffffffffffff207b1e5bc9cf1fedcd9b8b66d68866e4f854a374295ce9"
+          },
+          {
+            "counter": 9223372036854775808,
+            "result": "accepted",
+            "message": "03800000000000000039a5d8aa9edb3ac5733ea057a8979f8f42c72e790a415e"
+          },
+          {
+            "counter": 9223372036854775807,
+            "result": "dropped",
+            "message": "037fffffffffffffff207b1e5bc9cf1fedcd9b8b66d68866e4f854a374295ce9"
+          },
+          {
+            "counter": 9223372036854775808,
+            "result": "dropped",
+            "message": "03800000000000000039a5d8aa9edb3ac5733ea057a8979f8f42c72e790a415e"
+          },
+          {
+            "counter": 9223372036854775806,
+            "result": "accepted",
+            "message": "037ffffffffffffffe2c89d9c3a202981e89fd70b51aa6425c907d37fc1b1d07"
+          },
+          {
+            "counter": 18446744073709551614,
+            "result": "accepted",
+            "message": "03fffffffffffffffecead06cf0d395152cbea5340ac3917f7ee112d2c6bf4c3"
+          },
+          {
+            "counter": 18446744073709551613,
+            "result": "accepted",
+            "message": "03fffffffffffffffd79f84ceac1ed0fee4b47c25a3872a23a58d074ace38424"
+          },
+          {
+            "counter": 18446744073709551614,
+            "result": "dropped",
+            "message": "03fffffffffffffffecead06cf0d395152cbea5340ac3917f7ee112d2c6bf4c3"
+          },
+          {
+            "counter": 18446744073709551551,
+            "result": "accepted",
+            "message": "03ffffffffffffffbf418c8cc48da37d19ddbd385d36116f8e43a70bdf1accba"
+          },
+          {
+            "counter": 18446744073709551550,
+            "result": "dropped",
+            "message": "03ffffffffffffffbefe4e2a458cb42c6d31a9ca15028a731b063ccee7c7ff6b"
+          }
+        ]
+      }
+    ]
+  }
+}
