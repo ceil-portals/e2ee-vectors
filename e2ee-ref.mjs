@@ -589,6 +589,7 @@ console.log(
   JSON.stringify(
     {
       name: NAME,
+      // `webpoint` is the name of the Portals relay. A link to an address on it is webpoint:<address>.<public key>.
       link: `webpoint:${responder.address}.${b64url(responder.staticPublic)}`,
       prologue: hex(prologue),
       initiator: fieldsOf(initiator),

@@ -109,6 +109,7 @@ for (n, k, d) in [("I static", si, I["staticPublic"]!), ("I ephemeral", ei, I["e
   check("public " + n, k.publicKey.rawRepresentation.hex, d) }
 check("address I", addr(I["privateId"]!), I["address"]!); check("address R", addr(R["privateId"]!), R["address"]!)
 check("link key I", b64u(si.publicKey.rawRepresentation), I["staticPublicInLink"]!); check("link key R", b64u(sr.publicKey.rawRepresentation), R["staticPublicInLink"]!)
+// `webpoint` is the name of the Portals relay. A link to an address on it is webpoint:<address>.<public key>.
 check("link", "webpoint:\(addr(R["privateId"]!)).\(b64u(sr.publicKey.rawRepresentation))", v["link"] as! String)
 let pro = Data("portals-relay-e2ee/1".utf8)
 check("prologue", pro.hex, v["prologue"] as! String)

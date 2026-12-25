@@ -21,6 +21,8 @@ The handshake is `Noise_IK_25519_AESGCM_SHA256` of the [Noise Protocol Framework
 | `noise-check.mjs` | Checks the handshake functions of `e2ee-ref.mjs` against a published test vector of the Noise Protocol Framework |
 | `swift-check.swift` | A second implementation of the key texts and the messages, with CryptoKit. It makes every message of `vectors.json` itself and compares the bytes |
 
+The value `link` of `vectors.json` is a link to the responder's address on `webpoint`, the Portals relay: `webpoint:<address>.<public key>`.
+
 The scripts are written for producing and checking test vectors, not for use in an application.
 
 ## Using the vectors
